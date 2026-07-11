@@ -285,6 +285,36 @@ section { padding: 5rem 0; }
   margin-bottom: 0;
 }
 
+.hero-badges {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.hero-badge-label {
+  display: block;
+  font-family: var(--font-head);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--gold);
+  margin-bottom: 0.35rem;
+}
+
+.hero-badge-sub {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: rgba(255,255,255,0.8);
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .hero-badges { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+
 .btn {
   display: inline-block;
   font-family: var(--font-head);
