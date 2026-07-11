@@ -789,6 +789,95 @@ section { padding: 5rem 0; }
 .musing-card-link::after { content: ' →'; }
 .musing-card-link:hover { color: var(--blue-dark); }
 
+/* --- ESSAY (Data Musings article) --------------- */
+.essay-header {
+  background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 60%, #005ea6 100%);
+  color: var(--white);
+  padding: 8rem 0 3.5rem;
+}
+
+.essay-back {
+  display: inline-block;
+  font-family: var(--font-head);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 1.5rem;
+}
+.essay-back:hover { color: var(--white); }
+
+.essay-date {
+  font-family: var(--font-head);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.75rem;
+}
+
+.essay-title {
+  font-family: var(--font-head);
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 700;
+  color: var(--white);
+  line-height: 1.2;
+  max-width: 760px;
+  margin-bottom: 0.75rem;
+}
+
+.essay-byline {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.95rem;
+}
+
+.essay-body {
+  max-width: 720px;
+  padding-top: 3.5rem;
+  padding-bottom: 4rem;
+}
+
+.essay-body p {
+  color: var(--dark);
+  font-size: 1.05rem;
+  line-height: 1.85;
+  margin-bottom: 1.5rem;
+}
+
+.essay-body h2 {
+  font-family: var(--font-head);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--blue);
+  margin: 2.5rem 0 1rem;
+}
+
+.essay-figure {
+  margin: 2rem 0;
+}
+
+.essay-figure img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.essay-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--gray-light);
+}
+
+@media (max-width: 640px) {
+  .essay-header { padding: 6.5rem 0 2.5rem; }
+  .essay-body { padding-top: 2.5rem; }
+}
+
 /* --- CONTACT / BOOK A TALK ---------------------- */
 .contact-section {
   background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
