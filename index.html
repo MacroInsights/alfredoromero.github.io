@@ -50,31 +50,44 @@ description: "Interim Chair of Economics at NC A&T State University. Former Seni
       <div class="aei-text">
         <span class="aei-badge">Featured Initiative</span>
         <h2 class="aei-title">Aggie Economic Index</h2>
-        <p class="aei-desc">
-          The Aggie Economic Index (AEI) is a proprietary economic indicator developed at
-          North Carolina A&amp;T State University that tracks and forecasts regional economic
-          conditions across North Carolina. The index synthesizes labor market data, consumer
-          spending patterns, and business activity to provide timely, actionable economic
-          intelligence for policymakers, businesses, and community leaders.
+        <p class="aei-desc" id="aei-blurb">
+          A monthly coincident index tracking economic conditions across the Piedmont Triad —
+          synthesizing labor market data from all 12 counties into a single, actionable
+          signal for policymakers, businesses, and community leaders.
         </p>
-        <a href="#contact" class="btn btn-gold" style="display:inline-block;">Request the Report</a>
+        <div class="aei-ctas">
+          <a href="https://macroinsights.github.io/piedmont-triad-aei/" class="btn btn-gold" target="_blank" rel="noopener">View Full Report</a>
+          <a href="#contact" class="btn btn-outline-blue">Request Briefing</a>
+        </div>
       </div>
 
       <div class="aei-visual">
-        <div class="aei-chart-mock">
-          <p class="aei-chart-label">Aggie Economic Index</p>
-          <div class="aei-chart-bars">
-            <div class="bar" style="height:45%"></div>
-            <div class="bar" style="height:58%"></div>
-            <div class="bar" style="height:52%"></div>
-            <div class="bar" style="height:67%"></div>
-            <div class="bar" style="height:71%"></div>
-            <div class="bar" style="height:63%"></div>
-            <div class="bar" style="height:78%"></div>
-            <div class="bar" style="height:82%"></div>
-            <div class="bar highlight" style="height:91%"></div>
+        <div class="aei-live">
+          <div class="aei-meta">
+            <span class="aei-regime" id="aei-regime">Expansion</span>
+            <span class="aei-datemonth" id="aei-datemonth">As of May 2026</span>
           </div>
-          <p class="aei-chart-footer">NC Regional Economic Activity</p>
+          <div class="aei-metrics">
+            <div class="aei-metric">
+              <span class="aei-metric-value" id="aei-index">108.1</span>
+              <span class="aei-metric-label">Index Level</span>
+              <span class="aei-metric-sub">2019 = 100</span>
+            </div>
+            <div class="aei-metric">
+              <span class="aei-metric-value" id="aei-momentum">81</span>
+              <span class="aei-metric-label">Growth Momentum</span>
+              <span class="aei-metric-sub">out of 100</span>
+            </div>
+            <div class="aei-metric">
+              <span class="aei-metric-value" id="aei-labor">98.3</span>
+              <span class="aei-metric-label">Labor Utilization</span>
+              <span class="aei-metric-sub">2019 = 100</span>
+            </div>
+          </div>
+          <div class="aei-sparkline-wrap">
+            <svg id="aei-sparkline" class="aei-sparkline" viewBox="0 0 280 80" preserveAspectRatio="none"></svg>
+            <p class="aei-sparkline-label">8-quarter trend · Piedmont Triad</p>
+          </div>
         </div>
       </div>
 

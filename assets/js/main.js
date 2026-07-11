@@ -17,6 +17,64 @@ links.querySelectorAll('a').forEach(a => {
   a.addEventListener('click', () => links.classList.remove('open'));
 });
 
+// AEI: fetch live data and populate section
+(function () {
+  const AEI_JSON = 'https://macroinsights.github.io/piedmont-triad-aei/aei-current.json';
+
+  fetch(AEI_JSON)
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      var el = function (id) { return document.getElementById(id); };
+
+      el('aei-index').textContent    = parseFloat(d.index_value).toFixed(1);
+      el('aei-momentum').textContent = d.momentum;
+      el('aei-labor').textContent    = parseFloat(d.labor_utilization).toFixed(1);
+      el('aei-regime').textContent   = d.regime;
+      el('aei-datemonth').textContent = 'As of ' + d.data_month;
+      if (d.blurb) el('aei-blurb').textContent = d.blurb;
+
+      // Draw sparkline
+      var values = d.sparkline.map(function (p) { return p.value; });
+      var min = Math.min.apply(null, values) - 0.3;
+      var max = Math.max.apply(null, values) + 0.3;
+      var W = 280, H = 80;
+      var pts = values.map(function (v, i) {
+        var x = (i / (values.length - 1)) * W;
+        var y = H - ((v - min) / (max - min)) * (H - 6) - 3;
+        return x.toFixed(1) + ',' + y.toFixed(1);
+      });
+
+      var svg = el('aei-sparkline');
+      var ns  = 'http://www.w3.org/2000/svg';
+
+      // Area fill under the line
+      var area = document.createElementNS(ns, 'path');
+      area.setAttribute('d', 'M0,' + H + ' L' + pts.join(' L') + ' L' + W + ',' + H + ' Z');
+      area.setAttribute('fill', 'rgba(253,185,39,0.12)');
+      svg.appendChild(area);
+
+      // Line
+      var line = document.createElementNS(ns, 'polyline');
+      line.setAttribute('points', pts.join(' '));
+      line.setAttribute('fill', 'none');
+      line.setAttribute('stroke', '#FDB927');
+      line.setAttribute('stroke-width', '2.5');
+      line.setAttribute('stroke-linecap', 'round');
+      line.setAttribute('stroke-linejoin', 'round');
+      svg.appendChild(line);
+
+      // Dot on last point
+      var last = pts[pts.length - 1].split(',');
+      var dot  = document.createElementNS(ns, 'circle');
+      dot.setAttribute('cx', last[0]);
+      dot.setAttribute('cy', last[1]);
+      dot.setAttribute('r', '4');
+      dot.setAttribute('fill', '#FDB927');
+      svg.appendChild(dot);
+    })
+    .catch(function () { /* fail silently — static fallback values already shown */ });
+}());
+
 // Media: outlet filter + show-more
 (function () {
   const LIMIT    = 8;

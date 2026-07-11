@@ -357,6 +357,108 @@ section { padding: 5rem 0; }
   text-align: center;
 }
 
+/* AEI live data panel */
+.aei-ctas {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.btn-outline-blue {
+  background: transparent;
+  color: var(--blue);
+  border: 2px solid var(--blue);
+}
+.btn-outline-blue:hover {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.aei-live {
+  width: 100%;
+}
+
+.aei-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.aei-regime {
+  font-family: var(--font-head);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: rgba(253,185,39,0.25);
+  color: var(--gold);
+  padding: 0.25rem 0.7rem;
+  border-radius: 2rem;
+  border: 1px solid rgba(253,185,39,0.4);
+}
+
+.aei-datemonth {
+  font-family: var(--font-head);
+  font-size: 0.75rem;
+  color: rgba(255,255,255,0.55);
+  letter-spacing: 0.04em;
+}
+
+.aei-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.aei-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.aei-metric-value {
+  font-family: var(--font-head);
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.aei-metric-label {
+  font-family: var(--font-head);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.3;
+}
+
+.aei-metric-sub {
+  font-size: 0.65rem;
+  color: rgba(255,255,255,0.45);
+}
+
+.aei-sparkline-wrap {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 1rem;
+}
+
+.aei-sparkline {
+  width: 100%;
+  height: 80px;
+  display: block;
+}
+
+.aei-sparkline-label {
+  margin-top: 0.5rem;
+  font-family: var(--font-head);
+  font-size: 0.65rem;
+  color: rgba(255,255,255,0.4);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
 /* --- MEDIA -------------------------------------- */
 .media-section {}
 
