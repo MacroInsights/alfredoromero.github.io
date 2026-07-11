@@ -37,7 +37,7 @@ links.querySelectorAll('a').forEach(a => {
       var values = d.sparkline.map(function (p) { return p.value; });
       var min = Math.min.apply(null, values) - 0.3;
       var max = Math.max.apply(null, values) + 0.3;
-      var W = 280, H = 80;
+      var W = 280, H = 100;
       var pts = values.map(function (v, i) {
         var x = (i / (values.length - 1)) * W;
         var y = H - ((v - min) / (max - min)) * (H - 6) - 3;
