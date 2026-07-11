@@ -1,3 +1,12 @@
+// Hero: expand/collapse full bio
+function toggleBio(btn) {
+  const full = document.getElementById('hero-bio-full');
+  const expanded = full.style.display !== 'none';
+  full.style.display = expanded ? 'none' : 'block';
+  btn.textContent = expanded ? 'Read More' : 'Show Less';
+  btn.classList.toggle('active', !expanded);
+}
+
 // Nav: scroll shadow
 const nav = document.getElementById('site-nav');
 window.addEventListener('scroll', () => {

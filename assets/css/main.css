@@ -230,6 +230,36 @@ section { padding: 5rem 0; }
   margin-bottom: 1.25rem;
 }
 
+.bio-toggle {
+  display: inline-block;
+  margin-top: 0.25rem;
+  padding: 0.4rem 1rem;
+  background: rgba(255,255,255,0.1);
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,0.35);
+  border-radius: 5px;
+  font-family: var(--font-head);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.bio-toggle:hover,
+.bio-toggle.active {
+  background: rgba(255,255,255,0.2);
+  border-color: rgba(255,255,255,0.55);
+}
+
+.hero-bio-expanded {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.hero-bio-expanded p {
+  margin-bottom: 0;
+}
+
 .hero-focus-box {
   margin-top: 1.5rem;
   padding: 1.25rem 1.5rem;
