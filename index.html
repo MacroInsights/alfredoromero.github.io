@@ -127,7 +127,11 @@ description: "Interim Chair of Economics at NC A&T State University. Former Seni
         <p class="media-card-outlet">{{ item.outlet }}</p>
         <p class="media-card-title">{{ item.title }}</p>
         <p class="media-card-date">{{ item.date }}</p>
+        {% if item.quote %}
+        <p class="media-card-quote">{{ item.quote }}</p>
+        {% elsif item.url %}
         <a href="{{ item.url }}" class="media-card-link" target="_blank" rel="noopener">{{ item.link_text }}</a>
+        {% endif %}
       </div>
       {% endfor %}
     </div>

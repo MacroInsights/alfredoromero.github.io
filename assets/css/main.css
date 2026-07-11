@@ -617,6 +617,13 @@ section { padding: 5rem 0; }
   margin-bottom: 1rem;
 }
 
+.media-card-quote {
+  font-size: 0.875rem;
+  font-style: italic;
+  color: var(--gray);
+  line-height: 1.6;
+}
+
 .media-card-link {
   font-family: var(--font-head);
   font-size: 0.85rem;

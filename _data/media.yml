@@ -37,36 +37,28 @@
   title: "Commentary on The Inflation Reduction Act"
   date: "August 16, 2022"
   sort_date: "2022-08-16"
-  url: "commentary-on-msnbc-on-the-inflation-reduction-act-august-16-2022/"
+  url: "https://www.youtube.com/watch?v=ih-zhGDzRtE"
   link_text: "Watch segment"
 
 - outlet: WFMY News 2
   title: "Are we in a housing bubble? Economic fundamentals say no"
   date: "June 20, 2022"
   sort_date: "2022-06-20"
-  url: "commentary-in-wfmy2-june-20-2022/"
+  url: "https://www.wfmynews2.com/video/83-13e4af2e-132f-46b1-8b9d-bbc94e3e2384"
   link_text: "Watch segment"
 
 - outlet: WFMY News 2
   title: "Housing supply, high prices, and bubble fears"
   date: "May 2, 2022"
   sort_date: "2022-05-02"
-  url: "commentary-in-wfmy2-may-2-2022/"
+  url: "https://www.wfmynews2.com/video/83-9f2b8076-ed4e-4447-8a00-dba17d7a2e80"
   link_text: "Watch segment"
-
-- outlet: WFMY News 2
-  title: "Local economic commentary — multiple appearances"
-  date: "2022"
-  sort_date: "2022-01-01"
-  url: "commentary-in-wfmy/"
-  link_text: "Watch segments"
 
 - outlet: Univision Noticias
   title: "Interest rate hikes — a double-edged sword for families"
   date: "March 2022"
   sort_date: "2022-03-01"
-  url: "commentary-in-univision-noticias/"
-  link_text: "Watch segment"
+  quote: "“El incremento de las tasas de intereses es una navaja de dos filos... cuando suben las tasas de interes, entonces el costo de nuestras tarjetas de credito, el costo de comprar una casa, el costo de comprar un carro nuevo tambien va a subir.”"
 
 - outlet: Univision Noticias
   title: "Economic analysis on Univision Noticias"
@@ -79,22 +71,20 @@
   title: "Inflation's unequal burden — commentary in El Diario NY"
   date: "January 2022"
   sort_date: "2022-01-12"
-  url: "commentary-in-el-diario-ny/"
-  link_text: "Read article"
+  quote: "“El problema es que no puedes anticipar en qué porcentaje va a subir (la inflación) y afecta de manera desproporcional a diferentes grupos económicos.”"
 
 - outlet: Voz de América
   title: "U.S. inflation hits 7% — highest in nearly 40 years"
   date: "January 2022"
   sort_date: "2022-01-12"
-  url: "commentary-in-voz-de-america/"
+  url: "https://www.vozdeamerica.com/embed/player/0/6394241.html?type=video"
   link_text: "Watch segment"
 
 - outlet: Agencia EFE
   title: "Inflation's disproportionate impact on Latino communities"
   date: "January 2022"
   sort_date: "2022-01-12"
-  url: "commentary-on-agencia-efe/"
-  link_text: "Read article"
+  quote: "“Las familias de las comunidades de color y los latinos no tienen el mismo nivel de ahorros para suplementar el costo de los productos básicos, como energía, y se ven entonces forzados a recortar otros rubros de consumo.”"
 
 - outlet: Enlace Latino NC
   title: "¿Por qué está subiendo el precio de la gasolina y hasta cuándo?"
