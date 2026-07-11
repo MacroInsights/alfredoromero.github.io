@@ -7,6 +7,15 @@ function toggleBio(btn) {
   btn.classList.toggle('active', !expanded);
 }
 
+// Research: expand/collapse abstract
+function toggleAbstract(btn) {
+  const abstract = btn.nextElementSibling;
+  const expanded = abstract.style.display !== 'none';
+  abstract.style.display = expanded ? 'none' : 'block';
+  btn.textContent = expanded ? 'Show abstract' : 'Hide abstract';
+  btn.classList.toggle('active', !expanded);
+}
+
 // Nav: scroll shadow
 const nav = document.getElementById('site-nav');
 window.addEventListener('scroll', () => {
