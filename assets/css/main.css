@@ -1146,3 +1146,201 @@ section { padding: 5rem 0; }
   .aei-text { padding: 2rem; }
   .contact-form { padding: 1.5rem; }
 }
+
+/* =============================================
+   SPEAKING-FOCUSED REDESIGN (2026-09)
+   hero promise · video/bilingual · talks · consulting · subpages
+   ============================================= */
+
+.hero-right .hero-promise {
+  font-family: var(--font-head);
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--white);
+  margin-bottom: 1.25rem;
+}
+
+/* --- WATCH + BILINGUAL --- */
+.watch-section { background: var(--white); }
+.watch-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+.yt-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  background: var(--dark);
+}
+.yt-wrap iframe {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  border: 0;
+}
+.watch-caption {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+.watch-text .section-title { font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.watch-lead { color: var(--gray); margin-bottom: 1.5rem; }
+.faq {
+  border-top: 1px solid var(--gray-light);
+  padding: 0.85rem 0;
+}
+.faq:last-of-type { border-bottom: 1px solid var(--gray-light); }
+.faq summary {
+  cursor: pointer;
+  font-family: var(--font-head);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--blue);
+  list-style: none;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; float: right; color: var(--gold-dark); font-weight: 700; }
+.faq[open] summary::after { content: '\2212'; }
+.faq p { margin-top: 0.6rem; color: var(--dark); font-size: 0.95rem; }
+
+/* --- SIGNATURE TALKS --- */
+.talks-section { background: var(--off-white); }
+.talks-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.talk-card {
+  background: var(--white);
+  border-radius: 12px;
+  border-top: 4px solid var(--gold);
+  box-shadow: var(--shadow);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+.talk-title {
+  font-family: var(--font-head);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--blue);
+}
+.talk-take { color: var(--dark); font-size: 0.95rem; }
+.talk-for {
+  margin-top: auto;
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+.talk-for span {
+  display: block;
+  font-family: var(--font-head);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+}
+.talk-card-es { border-top-color: var(--blue); }
+.talk-card-custom {
+  background: var(--blue);
+  border-top-color: var(--gold);
+}
+.talk-card-custom .talk-title,
+.talk-card-custom .talk-take { color: var(--white); }
+.talk-cta {
+  margin-top: auto;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--gold);
+}
+.talk-cta:hover { color: var(--white); }
+.talks-actions {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* --- CONSULTING --- */
+.consult-section { background: var(--white); }
+.consult-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.consult-card {
+  border: 1px solid var(--gray-light);
+  border-left: 4px solid var(--blue);
+  border-radius: 10px;
+  padding: 1.5rem;
+  background: var(--off-white);
+}
+.consult-card h3 {
+  font-family: var(--font-head);
+  font-size: 1.05rem;
+  color: var(--blue);
+  margin-bottom: 0.5rem;
+}
+.consult-card p { font-size: 0.95rem; color: var(--dark); }
+
+/* --- select in the dark form --- */
+.contact-form select.form-input { appearance: auto; }
+.contact-form select.form-input option { color: var(--dark); }
+
+/* --- SUBPAGES (research, speaker kit) --- */
+.page-head { padding: 6rem 0 0; }
+.page-back { font-family: var(--font-head); font-weight: 500; font-size: 0.9rem; }
+.page-more { padding: 0 0 4rem; }
+.page-more-text { color: var(--gray); }
+
+.kit-section { padding: 2.5rem 0 5rem; }
+.kit-block {
+  background: var(--white);
+  border: 1px solid var(--gray-light);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+}
+.kit-block h3 {
+  font-family: var(--font-head);
+  font-size: 1.05rem;
+  color: var(--blue);
+  margin-bottom: 0.25rem;
+}
+.kit-meta { font-size: 0.8rem; color: var(--gray); margin-bottom: 0.75rem; }
+.kit-text p { margin-bottom: 0.8rem; }
+.kit-copy {
+  font-family: var(--font-head);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--blue);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--blue);
+  cursor: pointer;
+}
+.kit-copy:hover { background: var(--blue); color: var(--white); }
+.kit-grid { display: grid; grid-template-columns: 1fr 260px; gap: 2rem; align-items: start; }
+.kit-photo img { border-radius: 12px; box-shadow: var(--shadow); }
+.kit-facts { list-style: none; }
+.kit-facts li { padding: 0.35rem 0; border-bottom: 1px solid var(--gray-light); font-size: 0.95rem; }
+.kit-facts strong { font-family: var(--font-head); color: var(--blue); }
+
+@media (max-width: 900px) {
+  .watch-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .talks-grid, .consult-grid { grid-template-columns: 1fr 1fr; }
+  .kit-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .talks-grid, .consult-grid { grid-template-columns: 1fr; }
+}

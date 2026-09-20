@@ -95,7 +95,7 @@ links.querySelectorAll('a').forEach(a => {
 
 // Media: outlet filter + show-more
 (function () {
-  const LIMIT    = 8;
+  const LIMIT    = 6;
   const grid     = document.querySelector('.media-grid');
   if (!grid) return;
 
@@ -137,4 +137,23 @@ links.querySelectorAll('a').forEach(a => {
   });
 
   applyFilter('all');
+}());
+
+// Speaker kit: copy-to-clipboard buttons
+(function () {
+  document.querySelectorAll('.kit-copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var src = document.getElementById(btn.dataset.copy);
+      if (!src) return;
+      var text = Array.from(src.querySelectorAll('p')).map(function (p) { return p.textContent.trim(); }).join('\n\n');
+      var done = function () {
+        var old = btn.textContent;
+        btn.textContent = 'Copied';
+        setTimeout(function () { btn.textContent = old; }, 1500);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, function () {});
+      }
+    });
+  });
 }());
