@@ -157,3 +157,57 @@ links.querySelectorAll('a').forEach(a => {
     });
   });
 }());
+
+// --- Scroll-reveal ---------------------------------------------------
+(function () {
+  var els = document.querySelectorAll('[data-reveal]');
+  if (!els.length) return;
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function (el) { el.classList.add('revealed'); });
+    return;
+  }
+  var obs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        e.target.classList.add('revealed');
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  els.forEach(function (el) { obs.observe(el); });
+}());
+
+// --- AEI counter animation -------------------------------------------
+(function () {
+  function countUp(el, to, dur, decimals) {
+    var t0 = null;
+    function frame(ts) {
+      if (!t0) t0 = ts;
+      var p = Math.min((ts - t0) / dur, 1);
+      var v = p * to;
+      el.textContent = decimals ? v.toFixed(decimals) : Math.floor(v).toString();
+      if (p < 1) requestAnimationFrame(frame);
+      else el.textContent = decimals ? to.toFixed(decimals) : to.toString();
+    }
+    requestAnimationFrame(frame);
+  }
+
+  var section = document.querySelector('.aei-section');
+  if (!section || !('IntersectionObserver' in window)) return;
+  var fired = false;
+  var obs = new IntersectionObserver(function (entries) {
+    if (fired || !entries[0].isIntersecting) return;
+    fired = true;
+    var idxEl = document.getElementById('aei-index');
+    var momEl = document.getElementById('aei-momentum');
+    var labEl = document.getElementById('aei-labor');
+    var idx   = parseFloat(idxEl && idxEl.textContent);
+    var mom   = parseFloat(momEl && momEl.textContent);
+    var lab   = parseFloat(labEl && labEl.textContent);
+    if (!isNaN(idx)) countUp(idxEl, idx, 1100, 1);
+    if (!isNaN(mom)) countUp(momEl, mom, 1100, 0);
+    if (!isNaN(lab)) countUp(labEl, lab, 1100, 1);
+    obs.disconnect();
+  }, { threshold: 0.35 });
+  obs.observe(section);
+}());
