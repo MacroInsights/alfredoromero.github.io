@@ -1,3 +1,19 @@
+- outlet: The Assembly
+  title: "The Gig Is Up: UNC Health Does an About-Face on BidShift"
+  date: "September 17, 2026"
+  sort_date: "2026-09-17"
+  quote: "“Efficiency is not a bad thing. But from the fairness point of view, it might be, depending on how the rules of the game were set.”"
+  url: "https://www.theassemblync.com/news/health/healthcare/unc-health-bidshift-nurses-tech-platform-auction/"
+  link_text: "Read article"
+
+- outlet: WSJ
+  title: "Two Million Workers Are Locked Out of an Improving Job Market"
+  date: "July 15, 2026"
+  sort_date: "2026-07-15"
+  quote: "“People start to struggle to get back on their feet and they start taking lower-paying jobs. And so that usually puts that group of people into a lower rung of the income distribution.”"
+  url: "https://www.wsj.com/economy/jobs/unemployment-long-term-job-market-629199f9"
+  link_text: "Read article"
+
 - outlet: Telemundo
   title: "Jobs report analysis: what a weaker 2025 means for the economy"
   date: "February 11, 2026"
