@@ -49,7 +49,7 @@ links.querySelectorAll('a').forEach(a => {
       el('aei-labor').textContent    = parseFloat(d.labor_utilization).toFixed(1);
       el('aei-regime').textContent   = d.regime;
       el('aei-datemonth').textContent = 'As of ' + d.data_month;
-      if (d.blurb) el('aei-blurb').textContent = d.blurb;
+      if (d.blurb && el('aei-blurb')) el('aei-blurb').textContent = d.blurb;
 
       // Draw sparkline
       var values = d.sparkline.map(function (p) { return p.value; });
