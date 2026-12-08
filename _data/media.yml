@@ -1,3 +1,23 @@
+- outlet: Triad Business Journal
+  title: "2027 Economic Forecast — Moderator"
+  date: "December 10, 2026"
+  sort_date: "2026-12-10"
+  url: "https://www.bizjournals.com/triad/event/172836/2026/2027-economic-forecast"
+  link_text: "View event"
+
+- outlet: Truliant Foundation
+  title: "Fireside Chat at the Truliant Foundation's 2nd Annual Dinner"
+  date: "December 3, 2026"
+  sort_date: "2026-12-03"
+
+- outlet: WWAY-TV3
+  title: "NC A&T economist says Thanksgiving meal costs nearly doubled in two years"
+  date: "November 20, 2026"
+  sort_date: "2026-11-20"
+  quote: ""We are already in the middle of a crisis of affordability. So this is just going to compound the problem that most families have been feeling now for over a year.""
+  url: "https://www.wwaytv3.com/nc-at-economist-says-thanksgiving-meal-costs-nearly-doubled-in-two-years/"
+  link_text: "Read article"
+
 - outlet: The Assembly
   title: "The Gig Is Up: UNC Health Does an About-Face on BidShift"
   date: "September 17, 2026"
