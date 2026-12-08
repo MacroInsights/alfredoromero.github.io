@@ -1,0 +1,30 @@
+---
+layout: default
+title: "Media | Alfredo A. Romero"
+description: "Television, radio, print and event appearances by economist Alfredo A. Romero, in English and Spanish."
+---
+
+<div class="page-head"><div class="container"><a href="{{ site.baseurl }}/" class="page-back">&larr; Back to home</a></div></div>
+
+<section class="media-section">
+  <div class="container">
+    <span class="section-label">Media</span>
+    <h2 class="section-title">All Appearances</h2>
+    <p class="section-subtitle">Television, radio, print and events, in English and Spanish.</p>
+
+    <div class="media-list">
+      {% assign sorted_media = site.data.media | sort: "sort_date" | reverse %}
+      {% for item in sorted_media %}
+      <div class="media-card">
+        {% if item.image %}<img src="{{ site.baseurl }}{{ item.image }}" alt="{{ item.title }}" class="media-card-img" loading="lazy">{% endif %}
+        <p class="media-card-outlet">{{ item.outlet }}</p>
+        <p class="media-card-title">{{ item.title }}</p>
+        <p class="media-card-date">{{ item.date }}</p>
+        {% if item.blurb %}<p class="media-card-quote">{{ item.blurb }}</p>{% endif %}
+        {% if item.quote %}<p class="media-card-quote">{{ item.quote }}</p>{% endif %}
+        {% if item.url %}<a href="{{ item.url }}" class="media-card-link" target="_blank" rel="noopener">{{ item.link_text }}</a>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

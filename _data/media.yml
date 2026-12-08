@@ -4,16 +4,20 @@
   sort_date: "2026-12-10"
   url: "https://www.bizjournals.com/triad/event/172836/2026/2027-economic-forecast"
   link_text: "View event"
+  blurb: "I moderate the 2027 forecast panel at Congdon Yards, High Point, with leaders in real estate, banking, construction and tax."
 
 - outlet: Truliant Foundation
   title: "Fireside Chat at the Truliant Foundation's 2nd Annual Dinner"
   date: "December 3, 2026"
   sort_date: "2026-12-03"
+  image: "/assets/images/media/2026-12-03-truliant.jpg"
+  blurb: "A fireside chat on the 2027 economy with Truliant CEO Todd Hall, before the Foundation's VIP partners."
 
 - outlet: WWAY-TV3
-  title: "NC A&T economist says Thanksgiving meal costs nearly doubled in two years"
+  title: "Thanksgiving prices and the affordability squeeze"
   date: "November 20, 2026"
   sort_date: "2026-11-20"
+  image: "/assets/images/media/2026-11-20-wway.jpg"
   quote: "“We are already in the middle of a crisis of affordability. So this is just going to compound the problem that most families have been feeling now for over a year.”"
   url: "https://www.wwaytv3.com/nc-at-economist-says-thanksgiving-meal-costs-nearly-doubled-in-two-years/"
   link_text: "Read article"
