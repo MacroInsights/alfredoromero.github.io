@@ -22,6 +22,7 @@ description: "Television, radio, print and event appearances by economist Alfred
         <p class="media-card-date">{{ item.date }}</p>
         {% if item.blurb %}<p class="media-card-quote">{{ item.blurb }}</p>{% endif %}
         {% if item.quote %}<p class="media-card-quote">{{ item.quote }}</p>{% endif %}
+        {% if item.testimonial %}<blockquote class="card-testimonial"><p>“{{ item.testimonial }}”</p><cite><strong>{{ item.testimonial_by }}</strong>, {{ item.testimonial_title }}</cite></blockquote>{% endif %}
         {% if item.url %}<a href="{{ item.url }}" class="media-card-link" target="_blank" rel="noopener">{{ item.link_text }}</a>{% endif %}
       </div>
       {% endfor %}

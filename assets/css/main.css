@@ -1640,33 +1640,23 @@ section { padding: 5rem 0; }
 .hero2-grid > *, .recent-grid > * { min-width: 0; }
 .hero2-photo { object-position: 45% center; }
 
-/* ---------- Testimonial (Speaking section) ---------- */
-.testimonial {
-  max-width: 820px;
-  margin: 3rem auto 0;
-  padding: 2rem 2.25rem;
-  background: var(--white);
-  border-left: 4px solid var(--gold);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
+/* ---------- Testimonial inside a media card ---------- */
+.card-testimonial {
+  margin: 0.4rem 0 0;
+  padding: 0.2rem 0 0.2rem 0.85rem;
+  border-left: 3px solid var(--gold);
 }
-.testimonial-quote { margin: 0; }
-.testimonial-quote p {
-  font-family: var(--font-body);
-  font-size: 1.15rem;
-  line-height: 1.65;
+.card-testimonial p {
+  font-size: 0.9rem;
+  line-height: 1.55;
   font-style: italic;
   color: var(--dark);
-  margin: 0;
+  margin: 0 0 0.4rem;
 }
-.testimonial-cite {
-  margin-top: 1rem;
-  font-family: var(--font-head);
-  font-size: 0.95rem;
+.card-testimonial cite {
+  display: block;
+  font-style: normal;
+  font-size: 0.8rem;
   color: var(--gray);
 }
-.testimonial-cite strong { color: var(--blue); }
-@media (max-width: 640px) {
-  .testimonial { padding: 1.5rem; margin-top: 2rem; }
-  .testimonial-quote p { font-size: 1.02rem; }
-}
+.card-testimonial cite strong { color: var(--blue); }

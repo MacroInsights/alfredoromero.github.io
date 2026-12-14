@@ -78,6 +78,7 @@ description: "Chair of Economics at NC A&T State University. Former Senior Econo
           <h3 class="recent-title">{{ item.title }}</h3>
           {% if item.blurb %}<p class="recent-text">{{ item.blurb }}</p>
           {% elsif item.quote %}<p class="recent-text recent-quote">{{ item.quote }}</p>{% endif %}
+          {% if item.testimonial %}<blockquote class="card-testimonial"><p>“{{ item.testimonial }}”</p><cite><strong>{{ item.testimonial_by }}</strong>, {{ item.testimonial_title }}</cite></blockquote>{% endif %}
           {% if item.url %}<a href="{{ item.url }}" class="media-card-link" target="_blank" rel="noopener">{{ item.link_text }}</a>{% endif %}
         </div>
       </article>
@@ -192,13 +193,6 @@ description: "Chair of Economics at NC A&T State University. Former Senior Econo
         <a href="#contact" class="btn btn-gold">Book a Talk</a>
       </div>
     </div>
-
-    <figure class="testimonial" data-reveal>
-      <blockquote class="testimonial-quote">
-        <p>“Dr. Romero did an outstanding job moderating Triad Business Journal’s Economic Forecast event. His thoughtful questions, engaging style, and ability to connect economic trends to the opportunities and challenges facing our region helped create a meaningful and insightful conversation.”</p>
-      </blockquote>
-      <figcaption class="testimonial-cite"><strong>Mark Gendle</strong>, President and Publisher, Triad Business Journal</figcaption>
-    </figure>
   </div>
 </section>
 
