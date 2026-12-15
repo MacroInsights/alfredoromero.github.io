@@ -235,6 +235,6 @@ links.querySelectorAll('a').forEach(a => {
   }
   if (d0) d0.addEventListener('click', function () { show(0); });
   if (d1) d1.addEventListener('click', function () { show(1); });
-  setInterval(function () { show(idx + 1); }, 5000);
+  setInterval(function () { show(idx + 1); }, 10000);
 }());
 
