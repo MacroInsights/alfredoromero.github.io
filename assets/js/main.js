@@ -212,36 +212,3 @@ links.querySelectorAll('a').forEach(a => {
   obs.observe(section);
 }());
 
-// --- Testimonial carousel -------------------------------------------
-(function () {
-  var slides = document.querySelectorAll('.testimonial-slide');
-  var dots   = document.querySelectorAll('.testimonial-dot');
-  if (slides.length < 2) return;
-  var current = 0;
-  var timer;
-
-  // Force display via inline style so this works even without CSS loaded
-  slides.forEach(function (s) { s.style.display = 'none'; });
-  slides[0].style.display = 'block';
-
-  function goTo(n) {
-    slides[current].style.display = 'none';
-    slides[current].classList.remove('active');
-    dots[current].classList.remove('active');
-    current = (n + slides.length) % slides.length;
-    slides[current].style.display = 'block';
-    slides[current].classList.add('active');
-    dots[current].classList.add('active');
-  }
-
-  function resetTimer() {
-    clearInterval(timer);
-    timer = setInterval(function () { goTo(current + 1); }, 10000);
-  }
-
-  dots.forEach(function (dot, i) {
-    dot.addEventListener('click', function () { goTo(i); resetTimer(); });
-  });
-
-  resetTimer();
-}());
