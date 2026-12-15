@@ -91,9 +91,9 @@ description: "Chair of Economics at NC A&T State University. Former Senior Econo
         <p id=”tq-text”>”Dr. Romero did an outstanding job moderating Triad Business Journal’s Economic Forecast event. His thoughtful questions, engaging style, and ability to connect economic trends to the opportunities and challenges facing our region helped create a meaningful and insightful conversation.”</p>
       </blockquote>
       <figcaption class=”testimonial-cite”><strong id=”tq-name”>Mark Gendle</strong><span id=”tq-org”>, President and Publisher, Triad Business Journal</span></figcaption>
-      <div style=”display:flex;justify-content:center;gap:.5rem;margin-top:1.25rem”>
-        <button id=”tq-dot-0” onclick=”tqGo(0)” style=”width:9px;height:9px;border-radius:50%;border:none;background:#004684;cursor:pointer;padding:0” aria-label=”Quote 1”></button>
-        <button id=”tq-dot-1” onclick=”tqGo(1)” style=”width:9px;height:9px;border-radius:50%;border:none;background:#ccc;cursor:pointer;padding:0” aria-label=”Quote 2”></button>
+      <div style=”display:flex;justify-content:center;gap:.75rem;margin-top:1.5rem”>
+        <button id=”tq-dot-0” onclick=”tqGo(0)” style=”width:14px;height:14px;border-radius:50%;border:2px solid #004684;background:#004684;cursor:pointer;padding:0” aria-label=”Quote 1”></button>
+        <button id=”tq-dot-1” onclick=”tqGo(1)” style=”width:14px;height:14px;border-radius:50%;border:2px solid #004684;background:transparent;cursor:pointer;padding:0” aria-label=”Quote 2”></button>
       </div>
     </figure>
     <script>
@@ -107,8 +107,8 @@ description: "Chair of Economics at NC A&T State University. Former Senior Econo
         document.getElementById(‘tq-text’).textContent = tqData[tqIdx].text;
         document.getElementById(‘tq-name’).textContent = tqData[tqIdx].name;
         document.getElementById(‘tq-org’).textContent  = tqData[tqIdx].org;
-        document.getElementById(‘tq-dot-0’).style.background = tqIdx === 0 ? ‘#004684’ : ‘#ccc’;
-        document.getElementById(‘tq-dot-1’).style.background = tqIdx === 1 ? ‘#004684’ : ‘#ccc’;
+        document.getElementById(‘tq-dot-0’).style.background = tqIdx === 0 ? ‘#004684’ : ‘transparent’;
+        document.getElementById(‘tq-dot-1’).style.background = tqIdx === 1 ? ‘#004684’ : ‘transparent’;
         clearInterval(tqTimer);
         tqTimer = setInterval(function(){ tqGo(tqIdx + 1); }, 10000);
       }
