@@ -86,31 +86,32 @@ description: "Chair of Economics at NC A&T State University. Former Senior Econo
 
     <p class="recent-more"><a href="{{ site.baseurl }}/media/">All media appearances →</a></p>
 
-    <style>
-      .tq-wrap  { max-width:820px; margin:3rem auto 0; }
-      .tq-stack { display:grid; }
-      .tq-pane  { grid-area:1/1; padding:2rem 2.25rem; background:#fff; border-left:4px solid #FDB927; border-radius:8px; box-shadow:0 2px 16px rgba(0,0,0,.08); }
-      .tq-pane:nth-child(1) { animation:tqA 20s infinite; }
-      .tq-pane:nth-child(2) { opacity:0; animation:tqB 20s infinite; }
-      @keyframes tqA { 0%,40%{opacity:1} 50%,90%{opacity:0} 100%{opacity:1} }
-      @keyframes tqB { 0%,40%{opacity:0} 50%,90%{opacity:1} 100%{opacity:0} }
-    </style>
-    <div class=”tq-wrap”>
-      <div class=”tq-stack”>
-        <div class=”tq-pane”>
-          <blockquote class=”testimonial-quote”>
-            <p>”Dr. Romero did an outstanding job moderating Triad Business Journal’s Economic Forecast event. His thoughtful questions, engaging style, and ability to connect economic trends to the opportunities and challenges facing our region helped create a meaningful and insightful conversation.”</p>
-          </blockquote>
-          <figcaption class=”testimonial-cite”><strong>Mark Gendle</strong>, President and Publisher, Triad Business Journal</figcaption>
-        </div>
-        <div class=”tq-pane”>
-          <blockquote class=”testimonial-quote”>
-            <p>”Alfredo Romero is one of our most sought-after experts, with a remarkable ability to break down complex economic issues in a way that is accessible, culturally relevant, and meaningful to Hispanic audiences. He goes beyond explaining what is happening in the economy; he helps families understand, in real time, what it means for their wallets, their households, and their futures.”</p>
-          </blockquote>
-          <figcaption class=”testimonial-cite”><strong>Viridiana Vidal</strong>, NReal Media Strategies</figcaption>
-        </div>
+    <figure class=”testimonial” data-reveal>
+      <blockquote class=”testimonial-quote”>
+        <p id=”tq-text”>”Dr. Romero did an outstanding job moderating Triad Business Journal’s Economic Forecast event. His thoughtful questions, engaging style, and ability to connect economic trends to the opportunities and challenges facing our region helped create a meaningful and insightful conversation.”</p>
+      </blockquote>
+      <figcaption class=”testimonial-cite”><strong id=”tq-name”>Mark Gendle</strong><span id=”tq-org”>, President and Publisher, Triad Business Journal</span></figcaption>
+      <div style=”display:flex;justify-content:center;gap:.75rem;margin-top:1.25rem”>
+        <button id=”tq-d0” onclick=”tqGo(0)” style=”width:14px;height:14px;border-radius:50%;border:2px solid #004684;background:#004684;cursor:pointer;padding:0” aria-label=”Quote 1”></button>
+        <button id=”tq-d1” onclick=”tqGo(1)” style=”width:14px;height:14px;border-radius:50%;border:2px solid #004684;background:transparent;cursor:pointer;padding:0” aria-label=”Quote 2”></button>
       </div>
-    </div>
+    </figure>
+    <script>
+      var tqQ = [
+        [“\u201CDr. Romero did an outstanding job moderating Triad Business Journal\u2019s Economic Forecast event. His thoughtful questions, engaging style, and ability to connect economic trends to the opportunities and challenges facing our region helped create a meaningful and insightful conversation.\u201D”,”Mark Gendle”,”, President and Publisher, Triad Business Journal”],
+        [“\u201CAlfredo Romero is one of our most sought-after experts, with a remarkable ability to break down complex economic issues in a way that is accessible, culturally relevant, and meaningful to Hispanic audiences. He goes beyond explaining what is happening in the economy; he helps families understand, in real time, what it means for their wallets, their households, and their futures.\u201D”,”Viridiana Vidal”,”, NReal Media Strategies”]
+      ];
+      var tqI = 0;
+      function tqGo(n) {
+        tqI = n % 2;
+        document.getElementById(“tq-text”).textContent = tqQ[tqI][0];
+        document.getElementById(“tq-name”).textContent = tqQ[tqI][1];
+        document.getElementById(“tq-org”).textContent  = tqQ[tqI][2];
+        document.getElementById(“tq-d0”).style.background = tqI===0 ? “#004684” : “transparent”;
+        document.getElementById(“tq-d1”).style.background = tqI===1 ? “#004684” : “transparent”;
+      }
+      setInterval(function(){ tqGo(tqI+1); }, 5000);
+    </script>
   </div>
 </section>
 
