@@ -220,10 +220,16 @@ links.querySelectorAll('a').forEach(a => {
   var current = 0;
   var timer;
 
+  // Force display via inline style so this works even without CSS loaded
+  slides.forEach(function (s) { s.style.display = 'none'; });
+  slides[0].style.display = 'block';
+
   function goTo(n) {
+    slides[current].style.display = 'none';
     slides[current].classList.remove('active');
     dots[current].classList.remove('active');
     current = (n + slides.length) % slides.length;
+    slides[current].style.display = 'block';
     slides[current].classList.add('active');
     dots[current].classList.add('active');
   }
