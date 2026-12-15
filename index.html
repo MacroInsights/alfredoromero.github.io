@@ -86,55 +86,36 @@ description: "Chair of Economics at NC A&T State University. Former Senior Econo
 
     <p class="recent-more"><a href="{{ site.baseurl }}/media/">All media appearances →</a></p>
 
-    <style>
-      .testimonial-slide { display: none; }
-      .testimonial-slide.tc-active { display: block; }
-      .testimonial-dots { display:flex; justify-content:center; gap:.5rem; margin-top:1rem; }
-      .testimonial-dot { width:9px; height:9px; border-radius:50%; border:none; background:#ccc; cursor:pointer; padding:0; }
-      .testimonial-dot.tc-active { background:#004684; }
-    </style>
-
     <div class=”testimonial-carousel” data-reveal>
-      <figure class=”testimonial testimonial-slide tc-active”>
+      <figure class=”testimonial” id=”tq-0”>
         <blockquote class=”testimonial-quote”>
           <p>”Dr. Romero did an outstanding job moderating Triad Business Journal’s Economic Forecast event. His thoughtful questions, engaging style, and ability to connect economic trends to the opportunities and challenges facing our region helped create a meaningful and insightful conversation.”</p>
         </blockquote>
         <figcaption class=”testimonial-cite”><strong>Mark Gendle</strong>, President and Publisher, Triad Business Journal</figcaption>
       </figure>
-      <figure class=”testimonial testimonial-slide”>
+      <figure class=”testimonial” id=”tq-1” style=”display:none”>
         <blockquote class=”testimonial-quote”>
           <p>”Alfredo Romero is one of our most sought-after experts, with a remarkable ability to break down complex economic issues in a way that is accessible, culturally relevant, and meaningful to Hispanic audiences. He goes beyond explaining what is happening in the economy; he helps families understand, in real time, what it means for their wallets, their households, and their futures.”</p>
         </blockquote>
         <figcaption class=”testimonial-cite”><strong>Viridiana Vidal</strong>, NReal Media Strategies</figcaption>
       </figure>
-      <div class=”testimonial-dots”>
-        <button class=”testimonial-dot tc-active” aria-label=”Testimonial 1 of 2”></button>
-        <button class=”testimonial-dot” aria-label=”Testimonial 2 of 2”></button>
+      <div style=”display:flex;justify-content:center;gap:.5rem;margin-top:1rem”>
+        <button id=”tq-dot-0” onclick=”tqGo(0)” style=”width:9px;height:9px;border-radius:50%;border:none;background:#004684;cursor:pointer;padding:0” aria-label=”Quote 1”></button>
+        <button id=”tq-dot-1” onclick=”tqGo(1)” style=”width:9px;height:9px;border-radius:50%;border:none;background:#ccc;cursor:pointer;padding:0” aria-label=”Quote 2”></button>
       </div>
     </div>
-
     <script>
-    (function () {
-      var slides = document.querySelectorAll(‘.testimonial-slide’);
-      var dots   = document.querySelectorAll(‘.testimonial-dot’);
-      if (slides.length < 2) return;
-      var current = 0, timer;
-      function goTo(n) {
-        slides[current].classList.remove(‘tc-active’);
-        dots[current].classList.remove(‘tc-active’);
-        current = (n + slides.length) % slides.length;
-        slides[current].classList.add(‘tc-active’);
-        dots[current].classList.add(‘tc-active’);
+      var tqCurrent = 0, tqTimer;
+      function tqGo(n) {
+        document.getElementById(‘tq-’ + tqCurrent).style.display = ‘none’;
+        document.getElementById(‘tq-dot-’ + tqCurrent).style.background = ‘#ccc’;
+        tqCurrent = n % 2;
+        document.getElementById(‘tq-’ + tqCurrent).style.display = ‘block’;
+        document.getElementById(‘tq-dot-’ + tqCurrent).style.background = ‘#004684’;
+        clearInterval(tqTimer);
+        tqTimer = setInterval(function(){ tqGo((tqCurrent + 1) % 2); }, 10000);
       }
-      function resetTimer() {
-        clearInterval(timer);
-        timer = setInterval(function () { goTo(current + 1); }, 10000);
-      }
-      dots.forEach(function (dot, i) {
-        dot.addEventListener(‘click’, function () { goTo(i); resetTimer(); });
-      });
-      resetTimer();
-    }());
+      tqTimer = setInterval(function(){ tqGo((tqCurrent + 1) % 2); }, 10000);
     </script>
   </div>
 </section>
