@@ -212,3 +212,29 @@ links.querySelectorAll('a').forEach(a => {
   obs.observe(section);
 }());
 
+// --- Testimonial carousel ---
+(function () {
+  var text = document.getElementById('tq-text');
+  if (!text) return;
+  var name = document.getElementById('tq-name');
+  var org  = document.getElementById('tq-org');
+  var d0   = document.getElementById('tq-d0');
+  var d1   = document.getElementById('tq-d1');
+  var quotes = [
+    ['\u201CDr. Romero did an outstanding job moderating Triad Business Journal\u2019s Economic Forecast event. His thoughtful questions, engaging style, and ability to connect economic trends to the opportunities and challenges facing our region helped create a meaningful and insightful conversation.\u201D', 'Mark Gendle', ', President and Publisher, Triad Business Journal'],
+    ['\u201CAlfredo Romero is one of our most sought-after experts, with a remarkable ability to break down complex economic issues in a way that is accessible, culturally relevant, and meaningful to Hispanic audiences. He goes beyond explaining what is happening in the economy; he helps families understand, in real time, what it means for their wallets, their households, and their futures.\u201D', 'Viridiana Vidal', ', NReal Media Strategies']
+  ];
+  var idx = 0;
+  function show(n) {
+    idx = n % 2;
+    text.textContent = quotes[idx][0];
+    if (name) name.textContent = quotes[idx][1];
+    if (org)  org.textContent  = quotes[idx][2];
+    if (d0) d0.style.background = idx === 0 ? '#004684' : 'transparent';
+    if (d1) d1.style.background = idx === 1 ? '#004684' : 'transparent';
+  }
+  if (d0) d0.addEventListener('click', function () { show(0); });
+  if (d1) d1.addEventListener('click', function () { show(1); });
+  setInterval(function () { show(idx + 1); }, 5000);
+}());
+
