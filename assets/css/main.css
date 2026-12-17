@@ -1785,9 +1785,45 @@ section { padding: 5rem 0; }
   border-bottom: 1px solid rgba(255,255,255,0.08);
 }
 .consult-home-clients-list li:last-child { border-bottom: none; }
+.consult-home-results {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  justify-content: center;
+}
+.consult-home-result {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem 1.5rem;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-left: 4px solid var(--gold);
+  border-radius: .5rem;
+  gap: .2rem;
+}
+.consult-home-result-num {
+  font-family: var(--font-head);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+.consult-home-result-client {
+  font-size: .9rem;
+  font-weight: 600;
+  color: #fff;
+  margin-top: .3rem;
+}
+.consult-home-result-sub {
+  font-size: .78rem;
+  color: rgba(255,255,255,0.55);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
 @media (max-width: 768px) {
   .consult-home-card { grid-template-columns: 1fr; gap: 2rem; }
   .consult-home-stats { gap: 1.5rem; }
+  .consult-home-result-num { font-size: 1.6rem; }
 }
 
 /* ================================================
