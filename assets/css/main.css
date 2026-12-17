@@ -1791,207 +1791,273 @@ section { padding: 5rem 0; }
 }
 
 /* ================================================
-   CONSULTING PAGE — FULL REDESIGN
+   CONSULTING PAGE
    ================================================ */
 
 /* Hero */
-.consult-hero {
-  padding: 5rem 0 4rem;
+.cp-hero {
   background: var(--blue);
+  padding: 4rem 0 0;
 }
-.consult-hero-h1 {
+.cp-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding-bottom: 3rem;
+}
+.cp-hero-text .section-label { margin-bottom: .75rem; display: inline-block; }
+.cp-hero-h1 {
   font-family: var(--font-head);
-  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-size: clamp(1.9rem, 3vw, 2.8rem);
   font-weight: 800;
   color: var(--white);
-  margin: .75rem 0 1.25rem;
-  max-width: 700px;
   line-height: 1.15;
+  margin: .5rem 0 1.25rem;
 }
-.consult-hero-sub {
+.cp-hero-sub {
   color: rgba(255,255,255,0.8);
-  font-size: 1.1rem;
-  line-height: 1.7;
-  max-width: 600px;
+  font-size: 1rem;
+  line-height: 1.75;
   margin: 0 0 2rem;
 }
+.cp-hero-photo-wrap { border-radius: 1rem; overflow: hidden; }
+.cp-hero-photo { width: 100%; height: 340px; object-fit: cover; object-position: center top; display: block; }
 
-/* Trust signals */
-.consult-trust-section {
-  padding: 4rem 0;
-  background: var(--white);
-  border-bottom: 1px solid var(--gray-light);
+.cp-stats-strip {
+  display: flex;
+  gap: 0;
+  border-top: 1px solid rgba(255,255,255,0.15);
 }
-.consult-trust-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 2.5rem;
+.cp-stat {
+  flex: 1;
+  padding: 1.5rem 2rem;
+  border-right: 1px solid rgba(255,255,255,0.15);
 }
-.consult-trust-num {
-  font-family: var(--font-head);
-  font-size: .78rem;
-  font-weight: 700;
-  letter-spacing: .12em;
-  color: var(--gold-dark);
+.cp-stat:last-child { border-right: none; }
+.cp-stat-val {
   display: block;
-  margin-bottom: .75rem;
-}
-.consult-trust-head {
   font-family: var(--font-head);
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: var(--blue);
-  margin: 0 0 .6rem;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--gold);
+  line-height: 1;
 }
-.consult-trust-body {
-  font-size: .93rem;
-  color: var(--gray);
-  line-height: 1.65;
-  margin: 0;
+.cp-stat-label {
+  display: block;
+  font-size: .78rem;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: rgba(255,255,255,0.55);
+  margin-top: .35rem;
 }
 
-/* Case studies */
-.consult-cases-section {
+/* Featured case */
+.cp-featured {
   padding: 5rem 0;
-  background: #f8f9fb;
+  background: var(--off-white);
 }
-.consult-cases-grid {
+.cp-featured-card {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 0;
+  background: var(--blue);
+  border-radius: 1rem;
+  overflow: hidden;
+  margin-top: 2rem;
+  box-shadow: var(--shadow-lg);
+}
+.cp-featured-result {
+  background: var(--blue-dark);
+  padding: 3rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.cp-featured-num {
+  font-family: var(--font-head);
+  font-size: clamp(2.8rem, 5vw, 4rem);
+  font-weight: 800;
+  color: var(--gold);
+  line-height: 1;
+  display: block;
+}
+.cp-featured-num-label {
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-top: .5rem;
+  display: block;
+}
+.cp-featured-detail {
+  font-size: .85rem;
+  color: rgba(255,255,255,0.6);
+  margin-top: .5rem;
+  display: block;
+}
+.cp-featured-body {
+  padding: 3rem 2.5rem;
+}
+.cp-featured-title {
+  font-family: var(--font-head);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--white);
+  margin: .5rem 0 1rem;
+}
+.cp-featured-desc {
+  color: rgba(255,255,255,0.75);
+  font-size: .95rem;
+  line-height: 1.7;
+  margin: 0 0 1.5rem;
+}
+.cp-featured-body .research-link { color: var(--gold); }
+
+/* Case cards */
+.cp-cases {
+  padding: 5rem 0;
+  background: var(--white);
+}
+.cp-cases-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1.5rem;
-  margin-top: 2.5rem;
+  margin-top: 2rem;
 }
-.case-card {
+.cp-case-card {
   background: var(--white);
+  border: 1px solid var(--gray-light);
   border-radius: .75rem;
-  border-left: 4px solid var(--blue);
-  padding: 1.75rem;
-  display: flex;
-  flex-direction: column;
-  gap: .75rem;
+  padding: 2rem;
+  transition: box-shadow .2s, transform .2s;
 }
-.case-card-header {
-  display: flex;
-  align-items: center;
-  gap: .75rem;
+.cp-case-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-3px);
 }
-.case-client {
+.cp-case-result {
   font-family: var(--font-head);
-  font-size: 1.05rem;
-  font-weight: 600;
+  font-size: 2.5rem;
+  font-weight: 800;
   color: var(--blue);
-  margin: 0;
+  line-height: 1;
 }
-.case-stake {
-  font-size: .9rem;
+.cp-case-result-label {
+  font-size: .82rem;
   color: var(--gray);
-  line-height: 1.6;
-  margin: 0;
+  margin-top: .3rem;
 }
-.case-stake span {
+.cp-case-divider {
+  height: 2px;
+  background: var(--gold);
+  width: 2.5rem;
+  margin: 1.25rem 0;
+}
+.cp-case-client {
+  font-family: var(--font-head);
+  font-size: 1rem;
   font-weight: 600;
   color: var(--dark);
+  margin: 0 0 .25rem;
 }
-.case-result {
-  font-family: var(--font-head);
-  font-size: .95rem;
-  font-weight: 600;
+.cp-case-type {
+  font-size: .78rem;
+  text-transform: uppercase;
+  letter-spacing: .07em;
   color: var(--gold-dark);
-  margin: 0;
-  padding-top: .25rem;
-  border-top: 1px solid var(--gray-light);
+  margin: 0 0 .75rem;
+}
+.cp-case-desc {
+  font-size: .88rem;
+  color: var(--gray);
+  line-height: 1.65;
+  margin: 0 0 1rem;
 }
 
 /* Process */
-.consult-process-section {
+.cp-process {
   padding: 5rem 0;
-  background: var(--white);
+  background: var(--blue-light);
 }
-.consult-process-steps {
+.cp-process-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 2rem;
   margin-top: 2.5rem;
-  position: relative;
 }
-.consult-process-steps::before {
-  content: '';
-  position: absolute;
-  top: 2rem;
-  left: calc(16.66% + 1rem);
-  right: calc(16.66% + 1rem);
-  height: 2px;
-  background: var(--gray-light);
+.cp-process-step {
+  background: var(--white);
+  border-radius: .75rem;
+  padding: 2rem;
 }
-.consult-process-step {
-  position: relative;
-}
-.consult-process-num {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 3rem;
-  height: 3rem;
+.cp-process-num {
+  width: 2.75rem;
+  height: 2.75rem;
   border-radius: 50%;
   background: var(--blue);
   color: var(--white);
   font-family: var(--font-head);
   font-size: 1.1rem;
   font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   margin-bottom: 1.25rem;
-  position: relative;
-  z-index: 1;
 }
-.consult-process-head {
+.cp-process-head {
   font-family: var(--font-head);
   font-size: 1rem;
   font-weight: 600;
   color: var(--blue);
   margin: 0 0 .6rem;
 }
-.consult-process-body {
-  font-size: .9rem;
+.cp-process-body {
+  font-size: .88rem;
   color: var(--gray);
   line-height: 1.65;
   margin: 0;
 }
 
 /* CTA */
-.consult-cta-section {
+.cp-cta {
   padding: 5rem 0;
   background: var(--blue);
   text-align: center;
 }
-.consult-cta-h2 {
+.cp-cta-h2 {
   font-family: var(--font-head);
   font-size: clamp(1.6rem, 2.5vw, 2.2rem);
   font-weight: 700;
   color: var(--white);
   margin: 0 0 1rem;
 }
-.consult-cta-sub {
+.cp-cta-sub {
   color: rgba(255,255,255,0.8);
   font-size: 1rem;
   max-width: 500px;
   margin: 0 auto 2rem;
   line-height: 1.65;
 }
-.consult-cta-email {
+.cp-cta-email {
   margin-top: 1.25rem;
   font-size: .9rem;
   color: rgba(255,255,255,0.6);
 }
-.consult-cta-email a {
-  color: var(--gold);
-  text-decoration: none;
-}
+.cp-cta-email a { color: var(--gold); }
 
 /* Responsive */
+@media (max-width: 900px) {
+  .cp-hero-grid { grid-template-columns: 1fr; }
+  .cp-hero-photo-wrap { display: none; }
+  .cp-featured-card { grid-template-columns: 1fr; }
+  .cp-featured-result { padding: 2rem; }
+}
 @media (max-width: 768px) {
-  .consult-trust-grid { grid-template-columns: 1fr; gap: 2rem; }
-  .consult-cases-grid { grid-template-columns: 1fr; }
-  .consult-process-steps { grid-template-columns: 1fr; gap: 2rem; }
-  .consult-process-steps::before { display: none; }
+  .cp-stats-strip { flex-direction: column; }
+  .cp-stat { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.15); }
+  .cp-cases-grid { grid-template-columns: 1fr; }
+  .cp-process-grid { grid-template-columns: 1fr; }
 }
 
 /* Legacy consulting-page helpers (kept for compatibility) */
