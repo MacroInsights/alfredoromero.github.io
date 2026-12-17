@@ -1705,3 +1705,58 @@ section { padding: 5rem 0; }
   .testimonial-carousel { margin-top: 2rem; }
   .testimonial-quote p { font-size: 1.02rem; }
 }
+
+/* ================================================
+   CONSULTING PAGE
+   ================================================ */
+.consult-cta-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .75rem;
+  margin: 2rem 0 2.5rem;
+}
+.consult-cta-note {
+  font-size: .875rem;
+  color: var(--gray);
+  margin: 0;
+}
+.consult-section-head {
+  font-family: var(--font-head);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--blue);
+  margin: 2.5rem 0 1.25rem;
+}
+.consult-services {
+  margin-top: 3rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--gray-light);
+}
+.consult-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+.consult-service-card {
+  background: var(--blue-light);
+  border-radius: .75rem;
+  padding: 1.5rem;
+}
+.consult-service-card h4 {
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--blue);
+  margin: 0 0 .6rem;
+}
+.consult-service-card p {
+  font-size: .9rem;
+  color: var(--dark);
+  margin: 0;
+  line-height: 1.6;
+}
+@media (max-width: 768px) {
+  .consult-services-grid { grid-template-columns: 1fr; }
+}
