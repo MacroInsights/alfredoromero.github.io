@@ -220,21 +220,24 @@ links.querySelectorAll('a').forEach(a => {
   var org  = document.getElementById('tq-org');
   var d0   = document.getElementById('tq-d0');
   var d1   = document.getElementById('tq-d1');
+  var d2   = document.getElementById('tq-d2');
+  var dots = [d0, d1, d2];
   var quotes = [
     ['\u201CDr. Romero did an outstanding job moderating Triad Business Journal\u2019s Economic Forecast event. His thoughtful questions, engaging style, and ability to connect economic trends to the opportunities and challenges facing our region helped create a meaningful and insightful conversation.\u201D', 'Mark Gendle', ', President and Publisher, Triad Business Journal'],
-    ['\u201CAlfredo Romero is one of our most sought-after experts, with a remarkable ability to break down complex economic issues in a way that is accessible, culturally relevant, and meaningful to Hispanic audiences. He goes beyond explaining what is happening in the economy; he helps families understand, in real time, what it means for their wallets, their households, and their futures.\u201D', 'Viridiana Vidal', ', NReal Media Strategies']
+    ['\u201CAlfredo Romero is one of our most sought-after experts, with a remarkable ability to break down complex economic issues in a way that is accessible, culturally relevant, and meaningful to Hispanic audiences. He goes beyond explaining what is happening in the economy; he helps families understand, in real time, what it means for their wallets, their households, and their futures.\u201D', 'Viridiana Vidal', ', NReal Media Strategies'],
+    ['\u201CWe were honored to have Dr. Alfredo Romero join us for a fireside chat on the 2027 economic outlook with VIPs attending the Truliant Foundation Annual Dinner. His insights, candor, and engaging conversation provided our guests with a unique opportunity to explore important economic issues on a local and national level that they might not have otherwise experienced. It was the kind of meaningful dialogue and connection we hoped to inspire through this special evening, and our guests walked away entertained, more informed and with new perspectives on the economic issues impacting our members and the communities we serve together.\u201D', 'Todd Hall', ', President and CEO, Truliant Federal Credit Union']
   ];
   var idx = 0;
   function show(n) {
-    idx = n % 2;
+    idx = n % 3;
     text.textContent = quotes[idx][0];
     if (name) name.textContent = quotes[idx][1];
     if (org)  org.textContent  = quotes[idx][2];
-    if (d0) d0.style.background = idx === 0 ? '#004684' : 'transparent';
-    if (d1) d1.style.background = idx === 1 ? '#004684' : 'transparent';
+    dots.forEach(function (d, i) { if (d) d.style.background = i === idx ? '#004684' : 'transparent'; });
   }
   if (d0) d0.addEventListener('click', function () { show(0); });
   if (d1) d1.addEventListener('click', function () { show(1); });
+  if (d2) d2.addEventListener('click', function () { show(2); });
   setInterval(function () { show(idx + 1); }, 10000);
 }());
 
