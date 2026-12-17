@@ -1707,6 +1707,90 @@ section { padding: 5rem 0; }
 }
 
 /* ================================================
+   CONSULTING HOME SECTION
+   ================================================ */
+.consult-home-section {
+  padding: 5rem 0;
+  background: var(--blue);
+}
+.consult-home-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+.consult-home-text .aei-badge {
+  background: rgba(253,185,39,0.2);
+  color: var(--gold);
+}
+.consult-home-title {
+  font-family: var(--font-head);
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  font-weight: 700;
+  color: var(--white);
+  margin: .75rem 0 1rem;
+  line-height: 1.2;
+}
+.consult-home-desc {
+  color: rgba(255,255,255,0.82);
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0 0 1.5rem;
+}
+.consult-home-stats {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.consult-home-stat {
+  display: flex;
+  flex-direction: column;
+}
+.consult-home-stat-val {
+  font-family: var(--font-head);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+.consult-home-stat-label {
+  font-size: .78rem;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  color: rgba(255,255,255,0.6);
+  margin-top: .3rem;
+}
+.consult-home-clients {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 1rem;
+  padding: 2rem;
+}
+.consult-home-clients-label {
+  font-size: .78rem;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  color: var(--gold);
+  margin: 0 0 1rem;
+}
+.consult-home-clients-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.consult-home-clients-list li {
+  color: rgba(255,255,255,0.85);
+  font-size: .95rem;
+  padding: .5rem 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.consult-home-clients-list li:last-child { border-bottom: none; }
+@media (max-width: 768px) {
+  .consult-home-card { grid-template-columns: 1fr; gap: 2rem; }
+  .consult-home-stats { gap: 1.5rem; }
+}
+
+/* ================================================
    CONSULTING PAGE
    ================================================ */
 .consult-cta-row {
