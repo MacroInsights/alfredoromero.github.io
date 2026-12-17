@@ -1791,8 +1791,210 @@ section { padding: 5rem 0; }
 }
 
 /* ================================================
-   CONSULTING PAGE
+   CONSULTING PAGE — FULL REDESIGN
    ================================================ */
+
+/* Hero */
+.consult-hero {
+  padding: 5rem 0 4rem;
+  background: var(--blue);
+}
+.consult-hero-h1 {
+  font-family: var(--font-head);
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 800;
+  color: var(--white);
+  margin: .75rem 0 1.25rem;
+  max-width: 700px;
+  line-height: 1.15;
+}
+.consult-hero-sub {
+  color: rgba(255,255,255,0.8);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 0 2rem;
+}
+
+/* Trust signals */
+.consult-trust-section {
+  padding: 4rem 0;
+  background: var(--white);
+  border-bottom: 1px solid var(--gray-light);
+}
+.consult-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+}
+.consult-trust-num {
+  font-family: var(--font-head);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  color: var(--gold-dark);
+  display: block;
+  margin-bottom: .75rem;
+}
+.consult-trust-head {
+  font-family: var(--font-head);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--blue);
+  margin: 0 0 .6rem;
+}
+.consult-trust-body {
+  font-size: .93rem;
+  color: var(--gray);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Case studies */
+.consult-cases-section {
+  padding: 5rem 0;
+  background: #f8f9fb;
+}
+.consult-cases-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+.case-card {
+  background: var(--white);
+  border-radius: .75rem;
+  border-left: 4px solid var(--blue);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+.case-card-header {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+.case-client {
+  font-family: var(--font-head);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--blue);
+  margin: 0;
+}
+.case-stake {
+  font-size: .9rem;
+  color: var(--gray);
+  line-height: 1.6;
+  margin: 0;
+}
+.case-stake span {
+  font-weight: 600;
+  color: var(--dark);
+}
+.case-result {
+  font-family: var(--font-head);
+  font-size: .95rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+  margin: 0;
+  padding-top: .25rem;
+  border-top: 1px solid var(--gray-light);
+}
+
+/* Process */
+.consult-process-section {
+  padding: 5rem 0;
+  background: var(--white);
+}
+.consult-process-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2.5rem;
+  position: relative;
+}
+.consult-process-steps::before {
+  content: '';
+  position: absolute;
+  top: 2rem;
+  left: calc(16.66% + 1rem);
+  right: calc(16.66% + 1rem);
+  height: 2px;
+  background: var(--gray-light);
+}
+.consult-process-step {
+  position: relative;
+}
+.consult-process-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background: var(--blue);
+  color: var(--white);
+  font-family: var(--font-head);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  position: relative;
+  z-index: 1;
+}
+.consult-process-head {
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--blue);
+  margin: 0 0 .6rem;
+}
+.consult-process-body {
+  font-size: .9rem;
+  color: var(--gray);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* CTA */
+.consult-cta-section {
+  padding: 5rem 0;
+  background: var(--blue);
+  text-align: center;
+}
+.consult-cta-h2 {
+  font-family: var(--font-head);
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  font-weight: 700;
+  color: var(--white);
+  margin: 0 0 1rem;
+}
+.consult-cta-sub {
+  color: rgba(255,255,255,0.8);
+  font-size: 1rem;
+  max-width: 500px;
+  margin: 0 auto 2rem;
+  line-height: 1.65;
+}
+.consult-cta-email {
+  margin-top: 1.25rem;
+  font-size: .9rem;
+  color: rgba(255,255,255,0.6);
+}
+.consult-cta-email a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .consult-trust-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .consult-cases-grid { grid-template-columns: 1fr; }
+  .consult-process-steps { grid-template-columns: 1fr; gap: 2rem; }
+  .consult-process-steps::before { display: none; }
+}
+
+/* Legacy consulting-page helpers (kept for compatibility) */
 .consult-cta-row {
   display: flex;
   flex-direction: column;
